@@ -46,7 +46,7 @@ sections = [s for s in DATA["sections"] if s["items"]]
 total = sum(len(s["items"]) for s in sections)
 nav = "\n".join(f'<a href="#{e(s["id"])}">{e(s["title"])}</a>' for s in sections)
 submit = CONFIG.get("submit_url") or ""
-cta = (f'<a class="cta" href="{e(submit)}" target="_blank" rel="noopener">Submit your brand</a>' if submit else "")
+cta = (f'<a class="cta" href="{e(submit)}" target="_blank" rel="noopener">Complete the form</a>' if submit else "")
 title = CONFIG["title"]
 desc = f"{total} gifts from companies founded by Wharton and Penn alumnae, curated by WAFFA."
 
