@@ -6,7 +6,7 @@ The public gift shop page for the Wharton Alumnae Founders & Funders Association
 
 - `data/brands.json` is the list of brands on the page, grouped into sections. Only brands marked **Keep** in the 2026 decision column of the WAFFA Airtable belong here.
 - `logos/` holds a copy of each brand's logo (Airtable attachment links expire, so logos are stored here).
-- `data/site.json` holds page text and the "Submit your brand" form link.
+- `data/site.json` holds page text and the founder submission form link (`submit_url`). The form is https://airtable.com/shrfCGzwfo3FYUBxv and appears as the "Complete the form" button in the footer.
 - `build.py` turns those into `index.html`. Run `python3 build.py` after any change.
 - GitHub Pages serves `index.html` from the `main` branch.
 
