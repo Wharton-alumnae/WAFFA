@@ -13,7 +13,8 @@
      "year": "WG17",
      "byline": "Jacqueline Oak, WG17",
      "slug": "cardon",
-     "logo": "logos/cardon.png"
+     "logo": "logos/cardon.png",
+     "airtable_id": "recpPxE6ImovL6j7p"
     },
     {
      "name": "Untoxicated Skincare",
@@ -23,7 +24,8 @@
      "year": "WG13",
      "byline": "Annie Meyer Stansik, WG13",
      "slug": "untoxicated-skincare",
-     "logo": "logos/untoxicated-skincare.png"
+     "logo": "logos/untoxicated-skincare.png",
+     "airtable_id": "recCMyh6EKcDDUbbN"
     },
     {
      "name": "FLWR Napa Valley",
@@ -33,7 +35,8 @@
      "year": "W94 SAS94",
      "byline": "Jessica Mennella, W94 SAS94",
      "slug": "flwr-napa-valley",
-     "logo": "logos/flwr-napa-valley.png"
+     "logo": "logos/flwr-napa-valley.png",
+     "airtable_id": "recCumWadGs8OmPGI"
     },
     {
      "name": "Parfait",
@@ -43,7 +46,8 @@
      "year": "WG21",
      "byline": "Simone Kendle, WG21",
      "slug": "parfait",
-     "logo": ""
+     "logo": "",
+     "airtable_id": "recgLdLnXhBV7vjxc"
     },
     {
      "name": "Buckle Scrunchies",
@@ -53,7 +57,8 @@
      "year": "W20",
      "byline": "Hannah M. Le, W20",
      "slug": "buckle-scrunchies",
-     "logo": "logos/buckle-scrunchies.png"
+     "logo": "logos/buckle-scrunchies.png",
+     "airtable_id": "recEyv2gBkWXqpX9S"
     },
     {
      "name": "Nayko Naturals",
@@ -63,7 +68,8 @@
      "year": "WG20",
      "byline": "Chantee Butler, WG20",
      "slug": "nayko-naturals",
-     "logo": "logos/nayko-naturals.png"
+     "logo": "logos/nayko-naturals.png",
+     "airtable_id": "recHh8LJzme8zwEDt"
     },
     {
      "name": "PiperWai",
@@ -73,7 +79,8 @@
      "year": "W11",
      "byline": "Sarah Ribner, W11",
      "slug": "piperwai",
-     "logo": "logos/piperwai.png"
+     "logo": "logos/piperwai.png",
+     "airtable_id": "recPRIM2QHH7pCj0O"
     },
     {
      "name": "AAVRANI",
@@ -83,7 +90,8 @@
      "year": "WG19",
      "byline": "Rooshy Roy, WG19",
      "slug": "aavrani",
-     "logo": "logos/aavrani.png"
+     "logo": "logos/aavrani.png",
+     "airtable_id": "recrER9bcyQdn1f7K"
     },
     {
      "name": "FELOH",
@@ -93,7 +101,8 @@
      "year": "'13",
      "byline": "Jacqueline Baron, '13",
      "slug": "feloh",
-     "logo": "logos/feloh.png"
+     "logo": "logos/feloh.png",
+     "airtable_id": "recyBUBMJX10wdgl9"
     },
     {
      "name": "Fresh Chemistry",
@@ -103,7 +112,8 @@
      "year": "WG07, W02",
      "byline": "Nisha Dearborn, WG07, W02",
      "slug": "fresh-chemistry",
-     "logo": "logos/fresh-chemistry.png"
+     "logo": "logos/fresh-chemistry.png",
+     "airtable_id": "recaQtDNJvpZVTZRe"
     },
     {
      "name": "Stryke Club",
@@ -113,7 +123,8 @@
      "year": "W93",
      "byline": "Stacy Blackman, W93",
      "slug": "stryke-club",
-     "logo": ""
+     "logo": "",
+     "airtable_id": "recnzUo1maFvQoo3L"
     },
     {
      "name": "Caire Beauty",
@@ -123,7 +134,8 @@
      "year": "W84",
      "byline": "Celeste Lee, W84",
      "slug": "caire-beauty",
-     "logo": "logos/caire-beauty.png"
+     "logo": "logos/caire-beauty.png",
+     "airtable_id": "recwCFZ3SqcLwZaL8"
     },
     {
      "name": "Madison Reed",
@@ -133,7 +145,8 @@
      "year": "WG88",
      "byline": "Amy Errett, WG88",
      "slug": "madison-reed",
-     "logo": "logos/madison-reed.png"
+     "logo": "logos/madison-reed.png",
+     "airtable_id": "recqgraDrhpx33aJ5"
     },
     {
      "name": "Kite Beauty",
@@ -143,7 +156,8 @@
      "year": "WG20",
      "byline": "Nina Liu, WG20",
      "slug": "kite-beauty",
-     "logo": "logos/kite-beauty.png"
+     "logo": "logos/kite-beauty.png",
+     "airtable_id": "recuYU0CygZFrISdT"
     },
     {
      "name": "Thermaband",
@@ -153,7 +167,8 @@
      "year": "W91",
      "byline": "Debbie Dickinson, W91",
      "slug": "thermaband",
-     "logo": "logos/thermaband.png"
+     "logo": "logos/thermaband.png",
+     "airtable_id": "recEAl9X9Q3H134wx"
     },
     {
      "name": "Elix",
@@ -163,7 +178,8 @@
      "year": "WG19",
      "byline": "Lulu Ge, WG19",
      "slug": "elix",
-     "logo": "logos/elix.png"
+     "logo": "logos/elix.png",
+     "airtable_id": "recHyewqt9hS8xOFE"
     },
     {
      "name": "RMDY",
@@ -173,7 +189,8 @@
      "year": "WG20",
      "byline": "Kate Kim, WG20",
      "slug": "rmdy",
-     "logo": "logos/rmdy.png"
+     "logo": "logos/rmdy.png",
+     "airtable_id": "recmhcSOiN5kRfPBt"
     },
     {
      "name": "Selfkaire",
@@ -183,7 +200,8 @@
      "year": "Wharton MBA",
      "byline": "Kathy Chou, Wharton MBA",
      "slug": "selfkaire",
-     "logo": ""
+     "logo": "",
+     "airtable_id": "recwrRoKOhPt6FS68"
     }
    ]
   },
@@ -200,7 +218,8 @@
      "year": "WG08",
      "byline": "Liane Bennett, WG08",
      "slug": "trade-eights-cocktails",
-     "logo": "logos/trade-eights-cocktails.png"
+     "logo": "logos/trade-eights-cocktails.png",
+     "airtable_id": "rec0JwHw8XrXyUZfQ"
     },
     {
      "name": "Midnight Kettle Coffee",
@@ -210,7 +229,8 @@
      "year": "WG26",
      "byline": "Kareena Thakur, WG26",
      "slug": "midnight-kettle-coffee",
-     "logo": "logos/midnight-kettle-coffee.png"
+     "logo": "logos/midnight-kettle-coffee.png",
+     "airtable_id": "recBIk2goZ7lqNYfd"
     },
     {
      "name": "Kokada",
@@ -220,7 +240,8 @@
      "year": "WG23",
      "byline": "Breanna Golestani, WG23",
      "slug": "kokada",
-     "logo": "logos/kokada.png"
+     "logo": "logos/kokada.png",
+     "airtable_id": "recSD7Dy0nQiyhWie"
     },
     {
      "name": "Pekoe & Petals",
@@ -230,7 +251,8 @@
      "year": "WG00",
      "byline": "Cecilia Leung, WG00",
      "slug": "pekoe-petals",
-     "logo": "logos/pekoe-petals.png"
+     "logo": "logos/pekoe-petals.png",
+     "airtable_id": "recFHC0RnwELSYkbC"
     },
     {
      "name": "Copina Co.",
@@ -240,7 +262,8 @@
      "year": "C13",
      "byline": "Carolyn Vinnicombe Yachanin, C13",
      "slug": "copina-co",
-     "logo": "logos/copina-co.png"
+     "logo": "logos/copina-co.png",
+     "airtable_id": "recGhTFhi3l87We4k"
     },
     {
      "name": "Soupergirl",
@@ -250,7 +273,8 @@
      "year": "C99",
      "byline": "Sara Polon, C99",
      "slug": "soupergirl",
-     "logo": "logos/soupergirl.png"
+     "logo": "logos/soupergirl.png",
+     "airtable_id": "recIh9v0qHeG9FZBy"
     },
     {
      "name": "Twrl Milk Tea",
@@ -260,7 +284,8 @@
      "year": "Lauder '05",
      "byline": "Olivia Chen, Lauder '05",
      "slug": "twrl-milk-tea",
-     "logo": "logos/twrl-milk-tea.png"
+     "logo": "logos/twrl-milk-tea.png",
+     "airtable_id": "recLPXz65kKpkkGfU"
     },
     {
      "name": "munchrooms",
@@ -270,7 +295,8 @@
      "year": "WG19",
      "byline": "Gina Shi, WG19",
      "slug": "munchrooms",
-     "logo": "logos/munchrooms.png"
+     "logo": "logos/munchrooms.png",
+     "airtable_id": "recN4iPE2x9MlFP3x"
     },
     {
      "name": "brainfood",
@@ -280,7 +306,8 @@
      "year": "WG24 Lauder",
      "byline": "Juhi Gupta, WG24 Lauder",
      "slug": "brainfood",
-     "logo": "logos/brainfood.png"
+     "logo": "logos/brainfood.png",
+     "airtable_id": "recoHZzBPYR7ZbnQP"
     },
     {
      "name": "BoCa Flavor",
@@ -290,7 +317,8 @@
      "year": "WG19",
      "byline": "Jelece Morris, WG19",
      "slug": "boca-flavor",
-     "logo": "logos/boca-flavor.png"
+     "logo": "logos/boca-flavor.png",
+     "airtable_id": "recdSQCG9o5urL0IA"
     },
     {
      "name": "Paines Hollow Kitchen",
@@ -300,7 +328,8 @@
      "year": "WEV12",
      "byline": "Cindy Shaw, WEV12",
      "slug": "paines-hollow-kitchen",
-     "logo": "logos/paines-hollow-kitchen.png"
+     "logo": "logos/paines-hollow-kitchen.png",
+     "airtable_id": "reclsjlPs4gPll3Js"
     },
     {
      "name": "Mansa Tea",
@@ -310,7 +339,8 @@
      "year": "WG18",
      "byline": "Ashley Lim, WG18",
      "slug": "mansa-tea",
-     "logo": "logos/mansa-tea.png"
+     "logo": "logos/mansa-tea.png",
+     "airtable_id": "recriCovXzSjemXq1"
     },
     {
      "name": "Sip! Drinking Chocolate",
@@ -320,7 +350,8 @@
      "year": "C91, GFA95",
      "byline": "Yih-Ming Hsu, C91, GFA95",
      "slug": "sip-drinking-chocolate",
-     "logo": "logos/sip-drinking-chocolate.png"
+     "logo": "logos/sip-drinking-chocolate.png",
+     "airtable_id": "rectCcOLBq1v57PDi"
     },
     {
      "name": "Popadelics",
@@ -330,7 +361,8 @@
      "year": "W17",
      "byline": "Marilyn Yang, W17",
      "slug": "popadelics",
-     "logo": "logos/popadelics.png"
+     "logo": "logos/popadelics.png",
+     "airtable_id": "recyWuAhGkItZnXCw"
     }
    ]
   },
@@ -347,7 +379,8 @@
      "year": "W20",
      "byline": "Hannah M. Le, W20",
      "slug": "re-statement",
-     "logo": "logos/re-statement.png"
+     "logo": "logos/re-statement.png",
+     "airtable_id": "recAL0EYoBagGb2y3"
     },
     {
      "name": "Earth Heir",
@@ -357,7 +390,8 @@
      "year": "WG00",
      "byline": "Sasibai Kimis, WG00",
      "slug": "earth-heir",
-     "logo": "logos/earth-heir.png"
+     "logo": "logos/earth-heir.png",
+     "airtable_id": "recC3Lja7Fhq1JmJG"
     },
     {
      "name": "MOCALMO",
@@ -367,7 +401,8 @@
      "year": "W12",
      "byline": "Diana Kattan, W12",
      "slug": "mocalmo",
-     "logo": "logos/mocalmo.png"
+     "logo": "logos/mocalmo.png",
+     "airtable_id": "recQt7821S0g3RoDh"
     },
     {
      "name": "Fulton",
@@ -377,7 +412,8 @@
      "year": "WG21",
      "byline": "Libie Motchan, WG21",
      "slug": "fulton",
-     "logo": "logos/fulton.png"
+     "logo": "logos/fulton.png",
+     "airtable_id": "recRjf7MKA2zwmkE4"
     },
     {
      "name": "Geek Chic Fashion",
@@ -387,7 +423,8 @@
      "year": "W03",
      "byline": "Lysandra Weber, W03",
      "slug": "geek-chic-fashion",
-     "logo": "logos/geek-chic-fashion.png"
+     "logo": "logos/geek-chic-fashion.png",
+     "airtable_id": "recV9IxtkziNBcQNb"
     },
     {
      "name": "Dagne Dover",
@@ -397,7 +434,8 @@
      "year": "WG13",
      "byline": "Deepa Gandhi, WG13",
      "slug": "dagne-dover",
-     "logo": "logos/dagne-dover.png"
+     "logo": "logos/dagne-dover.png",
+     "airtable_id": "recpLHWwnJ1JDQLxp"
     },
     {
      "name": "Grey State",
@@ -407,7 +445,8 @@
      "year": "WG05",
      "byline": "Saima Chowdhury, WG05",
      "slug": "grey-state",
-     "logo": "logos/grey-state.png"
+     "logo": "logos/grey-state.png",
+     "airtable_id": "recnMhoQ239D7ikhY"
     },
     {
      "name": "Rocksbox",
@@ -417,7 +456,8 @@
      "year": "WG06",
      "byline": "Meaghan Rose, WG06",
      "slug": "rocksbox",
-     "logo": "logos/rocksbox.png"
+     "logo": "logos/rocksbox.png",
+     "airtable_id": "recrxCi56LLOrOob0"
     },
     {
      "name": "Playly",
@@ -427,7 +467,8 @@
      "year": "WG95",
      "byline": "Heidi Block, WG95",
      "slug": "playly",
-     "logo": "logos/playly.png"
+     "logo": "logos/playly.png",
+     "airtable_id": "rect2zvOIuaAh91jK"
     },
     {
      "name": "junglesuit",
@@ -437,7 +478,8 @@
      "year": "W03",
      "byline": "Catherine Cheung, W03",
      "slug": "junglesuit",
-     "logo": "logos/junglesuit.png"
+     "logo": "logos/junglesuit.png",
+     "airtable_id": "reczptwdgCCcV5rEX"
     },
     {
      "name": "Trouble",
@@ -447,7 +489,8 @@
      "year": "'83, '90",
      "byline": "Bari Harlam, '83, '90",
      "slug": "trouble",
-     "logo": "logos/trouble.png"
+     "logo": "logos/trouble.png",
+     "airtable_id": "recIGqKp2wv1U1TzZ"
     },
     {
      "name": "Harper Wilde",
@@ -457,7 +500,8 @@
      "year": "WG17",
      "byline": "Jenna Kerner & Jane Fisher, WG17",
      "slug": "harper-wilde",
-     "logo": "logos/harper-wilde.png"
+     "logo": "logos/harper-wilde.png",
+     "airtable_id": "recwRRvP8ZZ0cC5dI"
     },
     {
      "name": "Zuri",
@@ -467,7 +511,8 @@
      "year": "Penn",
      "byline": "Sandra Zhao, Penn",
      "slug": "zuri",
-     "logo": "logos/zuri.png"
+     "logo": "logos/zuri.png",
+     "airtable_id": "recWerq11ht1toCgN"
     },
     {
      "name": "BaubleBar",
@@ -477,7 +522,8 @@
      "year": "Wharton BS",
      "byline": "Daniella Yacobovsky, Wharton BS",
      "slug": "baublebar",
-     "logo": "logos/baublebar.png"
+     "logo": "logos/baublebar.png",
+     "airtable_id": "reczGEI8ezBEPyM86"
     },
     {
      "name": "Birdies",
@@ -487,7 +533,8 @@
      "year": "WG03",
      "byline": "Marisa Sharkey, WG03",
      "slug": "birdies",
-     "logo": "logos/birdies.png"
+     "logo": "logos/birdies.png",
+     "airtable_id": "rec824uLWlJuUwMTZ"
     },
     {
      "name": "Stone and Strand",
@@ -497,7 +544,8 @@
      "year": "Wharton",
      "byline": "Nadine McCarthy Kahane, Wharton",
      "slug": "stone-and-strand",
-     "logo": "logos/stone-and-strand.png"
+     "logo": "logos/stone-and-strand.png",
+     "airtable_id": "recPM0rKoumCXsy8G"
     }
    ]
   },
@@ -514,7 +562,8 @@
      "year": "WG12",
      "byline": "Rachel Cohen, WG12",
      "slug": "snowe",
-     "logo": "logos/snowe.png"
+     "logo": "logos/snowe.png",
+     "airtable_id": "recAMeRqZdKhf6hNB"
     },
     {
      "name": "10 Grove",
@@ -524,7 +573,8 @@
      "year": "W10",
      "byline": "Rana Taghdisi, W10",
      "slug": "10-grove",
-     "logo": "logos/10-grove.png"
+     "logo": "logos/10-grove.png",
+     "airtable_id": "recG0eFDNBHjhOtPL"
     },
     {
      "name": "Nurture&",
@@ -534,7 +584,8 @@
      "year": "WG16",
      "byline": "Emily Motayed Lancaster, WG16",
      "slug": "nurture",
-     "logo": "logos/nurture.png"
+     "logo": "logos/nurture.png",
+     "airtable_id": "recNFIuzXKFvCzW5G"
     },
     {
      "name": "Adara Rituals",
@@ -544,7 +595,8 @@
      "year": "W04",
      "byline": "Tara Townsend, W04",
      "slug": "adara-rituals",
-     "logo": "logos/adara-rituals.png"
+     "logo": "logos/adara-rituals.png",
+     "airtable_id": "recXzu0mZ5YKJzBmV"
     },
     {
      "name": "reStickity",
@@ -554,7 +606,8 @@
      "year": "WG92",
      "byline": "Jodi Albright Falk, WG92",
      "slug": "restickity",
-     "logo": "logos/restickity.png"
+     "logo": "logos/restickity.png",
+     "airtable_id": "reckd1eUiV5zW8ovt"
     },
     {
      "name": "Packed with Purpose",
@@ -564,7 +617,8 @@
      "year": "G10 WG10",
      "byline": "Leeatt Rothschild, G10 WG10",
      "slug": "packed-with-purpose",
-     "logo": "logos/packed-with-purpose.png"
+     "logo": "logos/packed-with-purpose.png",
+     "airtable_id": "recFH2atCHloLURzr"
     },
     {
      "name": "Collecto",
@@ -574,7 +628,8 @@
      "year": "WG18",
      "byline": "Federika Longinotti-Buitoni, WG18",
      "slug": "collecto",
-     "logo": "logos/collecto.png"
+     "logo": "logos/collecto.png",
+     "airtable_id": "recYBI7wwLzzULAL3"
     },
     {
      "name": "Great Jones",
@@ -584,7 +639,8 @@
      "year": "W12",
      "byline": "Maddy Moelis, W12",
      "slug": "great-jones",
-     "logo": "logos/great-jones.png"
+     "logo": "logos/great-jones.png",
+     "airtable_id": "recrnZpMw7ujc0YoS"
     },
     {
      "name": "Chippin",
@@ -594,7 +650,8 @@
      "year": "WG18",
      "byline": "Haley Russell, WG18",
      "slug": "chippin",
-     "logo": "logos/chippin.png"
+     "logo": "logos/chippin.png",
+     "airtable_id": "recOUTmIoiN9eilXT"
     }
    ]
   },
@@ -611,7 +668,8 @@
      "year": "WG01",
      "byline": "Kelly Lees, WG01",
      "slug": "meri-meri",
-     "logo": "logos/meri-meri.png"
+     "logo": "logos/meri-meri.png",
+     "airtable_id": "recWK9eHM5Hgz2Wt3"
     },
     {
      "name": "myTamarin",
@@ -621,7 +679,8 @@
      "year": "WG09",
      "byline": "Zarja Cibej, WG09",
      "slug": "mytamarin",
-     "logo": "logos/mytamarin.png"
+     "logo": "logos/mytamarin.png",
+     "airtable_id": "recIwGtk3xsbkXvwP"
     },
     {
      "name": "Purple Turtle",
@@ -631,7 +690,8 @@
      "year": "WG24",
      "byline": "Ankita Shrivastava, WG24",
      "slug": "purple-turtle",
-     "logo": "logos/purple-turtle.png"
+     "logo": "logos/purple-turtle.png",
+     "airtable_id": "reccpp2Ho7YkT0e0S"
     },
     {
      "name": "Primary",
@@ -641,7 +701,8 @@
      "year": "W95",
      "byline": "Christina Carbonell, W95",
      "slug": "primary",
-     "logo": "logos/primary.png"
+     "logo": "logos/primary.png",
+     "airtable_id": "recRiAzYHuXd5zM25"
     }
    ]
   },
@@ -658,7 +719,8 @@
      "year": "WG21",
      "byline": "Vi Tran, WG21",
      "slug": "hometown-flavors",
-     "logo": "logos/hometown-flavors.png"
+     "logo": "logos/hometown-flavors.png",
+     "airtable_id": "rec54VjEAG8j975sP"
     },
     {
      "name": "Fulphil",
@@ -668,7 +730,8 @@
      "year": "C18, SP2'19",
      "byline": "Tiffany Yau, C18, SP2'19",
      "slug": "fulphil",
-     "logo": "logos/fulphil.png"
+     "logo": "logos/fulphil.png",
+     "airtable_id": "reccgFsXmIv3UsRoZ"
     },
     {
      "name": "Odyssey Notebooks",
@@ -678,7 +741,8 @@
      "year": "WG24",
      "byline": "Rainbow (Laan) Yeung, WG24",
      "slug": "odyssey-notebooks",
-     "logo": "logos/odyssey-notebooks.png"
+     "logo": "logos/odyssey-notebooks.png",
+     "airtable_id": "rec7py1cq6ZpUdOPA"
     }
    ]
   }

@@ -1,0 +1,4 @@
+{
+ "note": "Airtable record IDs marked Keep that are intentionally NOT on the site. The sync must never add these. Add an ID here to hide a Keep row from the site.",
+ "records": []
+}
