@@ -1,0 +1,686 @@
+{
+ "sections": [
+  {
+   "id": "beauty",
+   "title": "Beauty & Wellness",
+   "sub": "For the self-care devotee",
+   "items": [
+    {
+     "name": "Cardon",
+     "url": "https://cardonskin.com",
+     "desc": "The cactus-based skincare line for men.",
+     "founder": "Jacqueline Oak",
+     "year": "WG17",
+     "byline": "Jacqueline Oak, WG17",
+     "slug": "cardon",
+     "logo": "logos/cardon.png"
+    },
+    {
+     "name": "Untoxicated Skincare",
+     "url": "https://www.untoxicated.com/",
+     "desc": "Revolutionizing Sensitive Skincare.",
+     "founder": "Annie Meyer Stansik",
+     "year": "WG13",
+     "byline": "Annie Meyer Stansik, WG13",
+     "slug": "untoxicated-skincare",
+     "logo": "logos/untoxicated-skincare.png"
+    },
+    {
+     "name": "FLWR Napa Valley",
+     "url": "https://www.flwrnapavalley.com",
+     "desc": "Artisan perfume house creating handmade, botanical scents designed to connect you with yourself.",
+     "founder": "Jessica Mennella",
+     "year": "W94 SAS94",
+     "byline": "Jessica Mennella, W94 SAS94",
+     "slug": "flwr-napa-valley",
+     "logo": "logos/flwr-napa-valley.png"
+    },
+    {
+     "name": "Parfait",
+     "url": "https://myparfait.com",
+     "desc": "Custom hair products powered by AI and computer vision technology.",
+     "founder": "Simone Kendle",
+     "year": "WG21",
+     "byline": "Simone Kendle, WG21",
+     "slug": "parfait",
+     "logo": ""
+    },
+    {
+     "name": "Buckle Scrunchies",
+     "url": "https://bucklescrunchie.com",
+     "desc": "Reinvented the hair tie elastic into what it always should've been.",
+     "founder": "Hannah M. Le",
+     "year": "W20",
+     "byline": "Hannah M. Le, W20",
+     "slug": "buckle-scrunchies",
+     "logo": "logos/buckle-scrunchies.png"
+    },
+    {
+     "name": "Nayko Naturals",
+     "url": "https://naykonaturals.com",
+     "desc": "Natural, handcrafted, preservative-free skincare products.",
+     "founder": "Chantee Butler",
+     "year": "WG20",
+     "byline": "Chantee Butler, WG20",
+     "slug": "nayko-naturals",
+     "logo": "logos/nayko-naturals.png"
+    },
+    {
+     "name": "PiperWai",
+     "url": "https://piperwai.com",
+     "desc": "PiperWai is a natural personal care brand that offers a range of sustainable and eco-friendly products.",
+     "founder": "Sarah Ribner",
+     "year": "W11",
+     "byline": "Sarah Ribner, W11",
+     "slug": "piperwai",
+     "logo": "logos/piperwai.png"
+    },
+    {
+     "name": "AAVRANI",
+     "url": "https://aavrani.com",
+     "desc": "Ayurvedic Beauty for all.",
+     "founder": "Rooshy Roy",
+     "year": "WG19",
+     "byline": "Rooshy Roy, WG19",
+     "slug": "aavrani",
+     "logo": "logos/aavrani.png"
+    },
+    {
+     "name": "FELOH",
+     "url": "https://feloh.com",
+     "desc": "Social marketplace for indie beauty - conscious, inclusive, and rewarding.",
+     "founder": "Jacqueline Baron",
+     "year": "'13",
+     "byline": "Jacqueline Baron, '13",
+     "slug": "feloh",
+     "logo": "logos/feloh.png"
+    },
+    {
+     "name": "Fresh Chemistry",
+     "url": "https://freshchemistry.com",
+     "desc": "Clean skincare that you activate for the freshness, potency & power your skin deserves.",
+     "founder": "Nisha Dearborn",
+     "year": "WG07, W02",
+     "byline": "Nisha Dearborn, WG07, W02",
+     "slug": "fresh-chemistry",
+     "logo": "logos/fresh-chemistry.png"
+    },
+    {
+     "name": "Stryke Club",
+     "url": "https://strykeclub.com",
+     "desc": "Skincare essentials for teen boys.",
+     "founder": "Stacy Blackman",
+     "year": "W93",
+     "byline": "Stacy Blackman, W93",
+     "slug": "stryke-club",
+     "logo": ""
+    },
+    {
+     "name": "Caire Beauty",
+     "url": "https://cairebeauty.com",
+     "desc": "Skincare for Grown-up Skin.",
+     "founder": "Celeste Lee",
+     "year": "W84",
+     "byline": "Celeste Lee, W84",
+     "slug": "caire-beauty",
+     "logo": "logos/caire-beauty.png"
+    },
+    {
+     "name": "Madison Reed",
+     "url": "https://madison-reed.com",
+     "desc": "Your best hair color yet.",
+     "founder": "Amy Errett",
+     "year": "WG88",
+     "byline": "Amy Errett, WG88",
+     "slug": "madison-reed",
+     "logo": "logos/madison-reed.png"
+    },
+    {
+     "name": "Kite Beauty",
+     "url": "https://kitebeauty.co",
+     "desc": "Makeup designed for busy lifestyles and tiny purses :).",
+     "founder": "Nina Liu",
+     "year": "WG20",
+     "byline": "Nina Liu, WG20",
+     "slug": "kite-beauty",
+     "logo": "logos/kite-beauty.png"
+    },
+    {
+     "name": "Thermaband",
+     "url": "https://thermaband.com",
+     "desc": "Reframing the reality of menopause using temperature-regulating wearable technology.",
+     "founder": "Debbie Dickinson",
+     "year": "W91",
+     "byline": "Debbie Dickinson, W91",
+     "slug": "thermaband",
+     "logo": "logos/thermaband.png"
+    },
+    {
+     "name": "Elix",
+     "url": "https://elixhealing.com",
+     "desc": "Elix is the first digital platform to use modern technology to personalize Traditional Chinese Medicine (TCM) online, by combining time-tested knowledge, medicinal herbs, and clinical research to empower self-healing and make access to scientifically-backed natural remedies more convenient and available than ever before.",
+     "founder": "Lulu Ge",
+     "year": "WG19",
+     "byline": "Lulu Ge, WG19",
+     "slug": "elix",
+     "logo": "logos/elix.png"
+    },
+    {
+     "name": "RMDY",
+     "url": "https://rmdy.com",
+     "desc": "Comprehensive gut health, simplified.",
+     "founder": "Kate Kim",
+     "year": "WG20",
+     "byline": "Kate Kim, WG20",
+     "slug": "rmdy",
+     "logo": "logos/rmdy.png"
+    },
+    {
+     "name": "Selfkaire",
+     "url": "https://selfkaire.com/",
+     "desc": "Everyday TLC whenever, wherever, from head to toe.",
+     "founder": "Kathy Chou",
+     "year": "Wharton MBA",
+     "byline": "Kathy Chou, Wharton MBA",
+     "slug": "selfkaire",
+     "logo": ""
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "title": "Food & Drink",
+   "sub": "For the host, the foodie and the hard-to-shop-for",
+   "items": [
+    {
+     "name": "Trade Eights Cocktails",
+     "url": "https://tradeeightscocktails.com",
+     "desc": "Bottled cocktails made with real spirits, juices, botanicals and spices.",
+     "founder": "Liane Bennett",
+     "year": "WG08",
+     "byline": "Liane Bennett, WG08",
+     "slug": "trade-eights-cocktails",
+     "logo": "logos/trade-eights-cocktails.png"
+    },
+    {
+     "name": "Midnight Kettle Coffee",
+     "url": "https://midnightkettle.com/",
+     "desc": "Low acid coffee, bold in flavor and easy on your stomach.",
+     "founder": "Kareena Thakur",
+     "year": "WG26",
+     "byline": "Kareena Thakur, WG26",
+     "slug": "midnight-kettle-coffee",
+     "logo": "logos/midnight-kettle-coffee.png"
+    },
+    {
+     "name": "Kokada",
+     "url": "https://kokada.com",
+     "desc": "Kokada the Original Coconut Spread is a better-for-you, USDA organic, refined sugar free, nut free, and naturally sweet coconut-based spread.",
+     "founder": "Breanna Golestani",
+     "year": "WG23",
+     "byline": "Breanna Golestani, WG23",
+     "slug": "kokada",
+     "logo": "logos/kokada.png"
+    },
+    {
+     "name": "Pekoe & Petals",
+     "url": "https://pekoeandpetalstea.com",
+     "desc": "Exquisitely crafted artisanal tea.",
+     "founder": "Cecilia Leung",
+     "year": "WG00",
+     "byline": "Cecilia Leung, WG00",
+     "slug": "pekoe-petals",
+     "logo": "logos/pekoe-petals.png"
+    },
+    {
+     "name": "Copina Co.",
+     "url": "https://copinaco.com",
+     "desc": "Plant-Based Collagen Supports for Your Elevated Daily Routine.",
+     "founder": "Carolyn Vinnicombe Yachanin",
+     "year": "C13",
+     "byline": "Carolyn Vinnicombe Yachanin, C13",
+     "slug": "copina-co",
+     "logo": "logos/copina-co.png"
+    },
+    {
+     "name": "Soupergirl",
+     "url": "https://thesoupergirl.com",
+     "desc": "Changing the planet one soup at a time.",
+     "founder": "Sara Polon",
+     "year": "C99",
+     "byline": "Sara Polon, C99",
+     "slug": "soupergirl",
+     "logo": "logos/soupergirl.png"
+    },
+    {
+     "name": "Twrl Milk Tea",
+     "url": "https://twrl.com",
+     "desc": "At Twrl Milk Tea, we’ve crafted the world’s first artisanal plant-based milk tea inspired by our Asian American heritage, innovation and sustainability.",
+     "founder": "Olivia Chen",
+     "year": "Lauder '05",
+     "byline": "Olivia Chen, Lauder '05",
+     "slug": "twrl-milk-tea",
+     "logo": "logos/twrl-milk-tea.png"
+    },
+    {
+     "name": "munchrooms",
+     "url": "https://munchrooms.com",
+     "desc": "Healthy snacking with our 100% plant based mushroom jerky.",
+     "founder": "Gina Shi",
+     "year": "WG19",
+     "byline": "Gina Shi, WG19",
+     "slug": "munchrooms",
+     "logo": "logos/munchrooms.png"
+    },
+    {
+     "name": "brainfood",
+     "url": "https://brainfoodmood.store",
+     "desc": "Enhanced sparkling water with brain-health nutrients for focus & stress resilience.",
+     "founder": "Juhi Gupta",
+     "year": "WG24 Lauder",
+     "byline": "Juhi Gupta, WG24 Lauder",
+     "slug": "brainfood",
+     "logo": "logos/brainfood.png"
+    },
+    {
+     "name": "BoCa Flavor",
+     "url": "https://bocaflavor.com",
+     "desc": "Caribbean Fusion Seasoning Blends.",
+     "founder": "Jelece Morris",
+     "year": "WG19",
+     "byline": "Jelece Morris, WG19",
+     "slug": "boca-flavor",
+     "logo": "logos/boca-flavor.png"
+    },
+    {
+     "name": "Paines Hollow Kitchen",
+     "url": "https://paineshollowkitchen.com",
+     "desc": "Baking kits and made-to-order baked goods.",
+     "founder": "Cindy Shaw",
+     "year": "WEV12",
+     "byline": "Cindy Shaw, WEV12",
+     "slug": "paines-hollow-kitchen",
+     "logo": "logos/paines-hollow-kitchen.png"
+    },
+    {
+     "name": "Mansa Tea",
+     "url": "https://mansatea.com",
+     "desc": "Handcrafted aged tea company for tea enthusiasts.",
+     "founder": "Ashley Lim",
+     "year": "WG18",
+     "byline": "Ashley Lim, WG18",
+     "slug": "mansa-tea",
+     "logo": "logos/mansa-tea.png"
+    },
+    {
+     "name": "Sip! Drinking Chocolate",
+     "url": "https://sipextraordinary.com",
+     "desc": "A rich, creamy drinking chocolate created by World Champion Pastry Chef En-Ming Hsu.",
+     "founder": "Yih-Ming Hsu",
+     "year": "C91, GFA95",
+     "byline": "Yih-Ming Hsu, C91, GFA95",
+     "slug": "sip-drinking-chocolate",
+     "logo": "logos/sip-drinking-chocolate.png"
+    },
+    {
+     "name": "Popadelics",
+     "url": "https://popadelics.com/",
+     "desc": "Shiitake mushrooms reimagined for the modern superfood snacker.",
+     "founder": "Marilyn Yang",
+     "year": "W17",
+     "byline": "Marilyn Yang, W17",
+     "slug": "popadelics",
+     "logo": "logos/popadelics.png"
+    }
+   ]
+  },
+  {
+   "id": "fashion",
+   "title": "Fashion & Accessories",
+   "sub": "For the one with great taste",
+   "items": [
+    {
+     "name": "RE.STATEMENT",
+     "url": "https://shoprestatement.com",
+     "desc": "Upcycling used clothing into wearable art.",
+     "founder": "Hannah M. Le",
+     "year": "W20",
+     "byline": "Hannah M. Le, W20",
+     "slug": "re-statement",
+     "logo": "logos/re-statement.png"
+    },
+    {
+     "name": "Earth Heir",
+     "url": "https://earthheir.com",
+     "desc": "Artisanal Luxe & Socially-Conscious Heritage pieces.",
+     "founder": "Sasibai Kimis",
+     "year": "WG00",
+     "byline": "Sasibai Kimis, WG00",
+     "slug": "earth-heir",
+     "logo": "logos/earth-heir.png"
+    },
+    {
+     "name": "MOCALMO",
+     "url": "https://mocalmo.com",
+     "desc": "World's Dressiest Sneakers.",
+     "founder": "Diana Kattan",
+     "year": "W12",
+     "byline": "Diana Kattan, W12",
+     "slug": "mocalmo",
+     "logo": "logos/mocalmo.png"
+    },
+    {
+     "name": "Fulton",
+     "url": "https://walkfulton.com",
+     "desc": "The world's most comfortable insoles.",
+     "founder": "Libie Motchan",
+     "year": "WG21",
+     "byline": "Libie Motchan, WG21",
+     "slug": "fulton",
+     "logo": "logos/fulton.png"
+    },
+    {
+     "name": "Geek Chic Fashion",
+     "url": "https://geekchicclothing.com",
+     "desc": "Modern + stylish women’s apparel handmade in NC.",
+     "founder": "Lysandra Weber",
+     "year": "W03",
+     "byline": "Lysandra Weber, W03",
+     "slug": "geek-chic-fashion",
+     "logo": "logos/geek-chic-fashion.png"
+    },
+    {
+     "name": "Dagne Dover",
+     "url": "https://dagnedover.com",
+     "desc": "Performance Bag Brand - Bags for work, travel, baby + life.",
+     "founder": "Deepa Gandhi",
+     "year": "WG13",
+     "byline": "Deepa Gandhi, WG13",
+     "slug": "dagne-dover",
+     "logo": "logos/dagne-dover.png"
+    },
+    {
+     "name": "Grey State",
+     "url": "https://greystateapparel.com",
+     "desc": "An ethical and sustainable clothing brand owned and operated by women.",
+     "founder": "Saima Chowdhury",
+     "year": "WG05",
+     "byline": "Saima Chowdhury, WG05",
+     "slug": "grey-state",
+     "logo": "logos/grey-state.png"
+    },
+    {
+     "name": "Rocksbox",
+     "url": "https://www.rocksbox.com",
+     "desc": "Rocksbox is a jewelry rental service.",
+     "founder": "Meaghan Rose",
+     "year": "WG06",
+     "byline": "Meaghan Rose, WG06",
+     "slug": "rocksbox",
+     "logo": "logos/rocksbox.png"
+    },
+    {
+     "name": "Playly",
+     "url": "https://playly.store",
+     "desc": "Premium pickleball equipment, apparel and accessories for recreational players.",
+     "founder": "Heidi Block",
+     "year": "WG95",
+     "byline": "Heidi Block, WG95",
+     "slug": "playly",
+     "logo": "logos/playly.png"
+    },
+    {
+     "name": "junglesuit",
+     "url": "https://junglesuit.com",
+     "desc": "Urban tropical fashion for sophisticated women.",
+     "founder": "Catherine Cheung",
+     "year": "W03",
+     "byline": "Catherine Cheung, W03",
+     "slug": "junglesuit",
+     "logo": "logos/junglesuit.png"
+    },
+    {
+     "name": "Trouble",
+     "url": "https://troublemakers.org",
+     "desc": "Honor your favorite TroubleMaker with a gift of Trouble merchandise and recognition.",
+     "founder": "Bari Harlam",
+     "year": "'83, '90",
+     "byline": "Bari Harlam, '83, '90",
+     "slug": "trouble",
+     "logo": "logos/trouble.png"
+    },
+    {
+     "name": "Harper Wilde",
+     "url": "https://harperwilde.com/",
+     "desc": "Bra shopping, without the BS.",
+     "founder": "Jenna Kerner & Jane Fisher",
+     "year": "WG17",
+     "byline": "Jenna Kerner & Jane Fisher, WG17",
+     "slug": "harper-wilde",
+     "logo": "logos/harper-wilde.png"
+    },
+    {
+     "name": "Zuri",
+     "url": "https://www.shopzuri.com/",
+     "desc": "One dress for all women, worn as a dress, shirt, jacket or skirt.",
+     "founder": "Sandra Zhao",
+     "year": "Penn",
+     "byline": "Sandra Zhao, Penn",
+     "slug": "zuri",
+     "logo": "logos/zuri.png"
+    },
+    {
+     "name": "BaubleBar",
+     "url": "https://www.baublebar.com/",
+     "desc": "The ultimate fashion accessory playground.",
+     "founder": "Daniella Yacobovsky",
+     "year": "Wharton BS",
+     "byline": "Daniella Yacobovsky, Wharton BS",
+     "slug": "baublebar",
+     "logo": "logos/baublebar.png"
+    },
+    {
+     "name": "Birdies",
+     "url": "https://birdies.com",
+     "desc": "The stylish flat that’s secretly a slipper.",
+     "founder": "Marisa Sharkey",
+     "year": "WG03",
+     "byline": "Marisa Sharkey, WG03",
+     "slug": "birdies",
+     "logo": "logos/birdies.png"
+    },
+    {
+     "name": "Stone and Strand",
+     "url": "https://www.stoneandstrand.com/",
+     "desc": "The place for amazing, beautiful, dainty little things.",
+     "founder": "Nadine McCarthy Kahane",
+     "year": "Wharton",
+     "byline": "Nadine McCarthy Kahane, Wharton",
+     "slug": "stone-and-strand",
+     "logo": "logos/stone-and-strand.png"
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "title": "Home & Gifting",
+   "sub": "For cozy nights in",
+   "items": [
+    {
+     "name": "Snowe",
+     "url": "https://snowehome.com",
+     "desc": "Incredible luxury home essentials in timeless (but not dated!) designs.",
+     "founder": "Rachel Cohen",
+     "year": "WG12",
+     "byline": "Rachel Cohen, WG12",
+     "slug": "snowe",
+     "logo": "logos/snowe.png"
+    },
+    {
+     "name": "10 Grove",
+     "url": "https://10grove.com",
+     "desc": "Luxury Italian bedding, sustainably crafted in the USA.",
+     "founder": "Rana Taghdisi",
+     "year": "W10",
+     "byline": "Rana Taghdisi, W10",
+     "slug": "10-grove",
+     "logo": "logos/10-grove.png"
+    },
+    {
+     "name": "Nurture&",
+     "url": "https://nurtureand.com",
+     "desc": "Nursery furniture for the modern parent.",
+     "founder": "Emily Motayed Lancaster",
+     "year": "WG16",
+     "byline": "Emily Motayed Lancaster, WG16",
+     "slug": "nurture",
+     "logo": "logos/nurture.png"
+    },
+    {
+     "name": "Adara Rituals",
+     "url": "https://adararituals.com",
+     "desc": "Modern Jewish Ritual Objects & Blessings in the Divine Feminine.",
+     "founder": "Tara Townsend",
+     "year": "W04",
+     "byline": "Tara Townsend, W04",
+     "slug": "adara-rituals",
+     "logo": "logos/adara-rituals.png"
+    },
+    {
+     "name": "reStickity",
+     "url": "https://restickity.com",
+     "desc": "reStickable pictures personalizes any space without causing wall damage.",
+     "founder": "Jodi Albright Falk",
+     "year": "WG92",
+     "byline": "Jodi Albright Falk, WG92",
+     "slug": "restickity",
+     "logo": "logos/restickity.png"
+    },
+    {
+     "name": "Packed with Purpose",
+     "url": "https://packedwithpurpose.gifts",
+     "desc": "Corporate gifting from purpose-driven companies to creates positive social change.",
+     "founder": "Leeatt Rothschild",
+     "year": "G10 WG10",
+     "byline": "Leeatt Rothschild, G10 WG10",
+     "slug": "packed-with-purpose",
+     "logo": "logos/packed-with-purpose.png"
+    },
+    {
+     "name": "Collecto",
+     "url": "https://www.collectoworld.com",
+     "desc": "Luxury registry and tableware from the world’s finest homeware designers.",
+     "founder": "Federika Longinotti-Buitoni",
+     "year": "WG18",
+     "byline": "Federika Longinotti-Buitoni, WG18",
+     "slug": "collecto",
+     "logo": "logos/collecto.png"
+    },
+    {
+     "name": "Great Jones",
+     "url": "https://greatjonesgoods.com",
+     "desc": "Beautiful, functional cookware that gets home chefs cooking more often.",
+     "founder": "Maddy Moelis",
+     "year": "W12",
+     "byline": "Maddy Moelis, W12",
+     "slug": "great-jones",
+     "logo": "logos/great-jones.png"
+    },
+    {
+     "name": "Chippin",
+     "url": "https://chippinpet.com",
+     "desc": "Planet-friendly dog food and treats made with cricket protein.",
+     "founder": "Haley Russell",
+     "year": "WG18",
+     "byline": "Haley Russell, WG18",
+     "slug": "chippin",
+     "logo": "logos/chippin.png"
+    }
+   ]
+  },
+  {
+   "id": "kids",
+   "title": "Kids & Family",
+   "sub": "For the little ones and their grown-ups",
+   "items": [
+    {
+     "name": "Meri Meri",
+     "url": "https://merimeri.com",
+     "desc": "Everything fun for life’s celebrations.",
+     "founder": "Kelly Lees",
+     "year": "WG01",
+     "byline": "Kelly Lees, WG01",
+     "slug": "meri-meri",
+     "logo": "logos/meri-meri.png"
+    },
+    {
+     "name": "myTamarin",
+     "url": "https://mytamarin.com",
+     "desc": "Putting parents first, we're championing parentcare, starting with rock-solid childcare.",
+     "founder": "Zarja Cibej",
+     "year": "WG09",
+     "byline": "Zarja Cibej, WG09",
+     "slug": "mytamarin",
+     "logo": "logos/mytamarin.png"
+    },
+    {
+     "name": "Purple Turtle",
+     "url": "https://purpleturtle.com",
+     "desc": "Books for kids from 2-6 years old.",
+     "founder": "Ankita Shrivastava",
+     "year": "WG24",
+     "byline": "Ankita Shrivastava, WG24",
+     "slug": "purple-turtle",
+     "logo": "logos/purple-turtle.png"
+    },
+    {
+     "name": "Primary",
+     "url": "https://www.primary.com",
+     "desc": "Awesome kids’ basics at reasonable prices.",
+     "founder": "Christina Carbonell",
+     "year": "W95",
+     "byline": "Christina Carbonell, W95",
+     "slug": "primary",
+     "logo": "logos/primary.png"
+    }
+   ]
+  },
+  {
+   "id": "books",
+   "title": "Books & Stationery",
+   "sub": "For readers, writers and planners",
+   "items": [
+    {
+     "name": "Hometown Flavors",
+     "url": "https://www.amazon.com/Hometown-Flavors-Vietnamese-Recipes-Vibrant/dp/1095089293/ref=sr_1_1?dchild=1&keywords=hometown+flavors&qid=1631643422&sr=8-1",
+     "desc": "Vietnamese cookbook with 50 recipes.",
+     "founder": "Vi Tran",
+     "year": "WG21",
+     "byline": "Vi Tran, WG21",
+     "slug": "hometown-flavors",
+     "logo": "logos/hometown-flavors.png"
+    },
+    {
+     "name": "Fulphil",
+     "url": "https://www.amazon.com/Build-Impact-Cheat-Social-Entrepreneurship/dp/B0C1JW1TD7/ref=sr_1_1?crid=380ME2U07RDF9&keywords=build+with+impact+tiffany+yau&qid=1681326666&sprefix=build+with+impact+tiffany+yau%2Caps%2C149&sr=8-1",
+     "desc": "Step-by-step guide teaching readers how to build a social enterprise with design thinking.",
+     "founder": "Tiffany Yau",
+     "year": "C18, SP2'19",
+     "byline": "Tiffany Yau, C18, SP2'19",
+     "slug": "fulphil",
+     "logo": "logos/fulphil.png"
+    },
+    {
+     "name": "Odyssey Notebooks",
+     "url": "https://odysseynotebooks.com",
+     "desc": "Premium notebooks for fountain pen users.",
+     "founder": "Rainbow (Laan) Yeung",
+     "year": "WG24",
+     "byline": "Rainbow (Laan) Yeung, WG24",
+     "slug": "odyssey-notebooks",
+     "logo": "logos/odyssey-notebooks.png"
+    }
+   ]
+  }
+ ]
+}
