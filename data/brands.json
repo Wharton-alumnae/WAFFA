@@ -363,6 +363,17 @@
      "slug": "popadelics",
      "logo": "logos/popadelics.png",
      "airtable_id": "recyWuAhGkItZnXCw"
+    },
+    {
+     "name": "Doze Tea",
+     "url": "https://dozetea.com/",
+     "desc": "Small-batch herbal chamomile teas blended to help you unwind and sleep better.",
+     "founder": "Vicky Gallivan",
+     "year": "W21",
+     "byline": "Vicky Gallivan, W21",
+     "slug": "doze-tea",
+     "logo": "logos/doze-tea.png",
+     "airtable_id": "recIRJSuCGYRKGU66"
     }
    ]
   },
