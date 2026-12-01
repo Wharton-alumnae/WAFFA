@@ -754,6 +754,17 @@
      "slug": "odyssey-notebooks",
      "logo": "logos/odyssey-notebooks.png",
      "airtable_id": "rec7py1cq6ZpUdOPA"
+    },
+    {
+     "name": "StoryMonde",
+     "url": "https://storymonde.com",
+     "desc": "Storytelling gift cards that let kids create, illustrate and print their own books.",
+     "founder": "MaryAnn Adaora Anugo",
+     "year": "WG18",
+     "byline": "MaryAnn Adaora Anugo, WG18",
+     "slug": "storymonde",
+     "logo": "logos/storymonde.png",
+     "airtable_id": "rec1bc52gDoxscXft"
     }
    ]
   }
