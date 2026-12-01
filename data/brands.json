@@ -557,6 +557,28 @@
      "slug": "stone-and-strand",
      "logo": "logos/stone-and-strand.png",
      "airtable_id": "recPM0rKoumCXsy8G"
+    },
+    {
+     "name": "SAJOR",
+     "url": "https://shopsajor.com/",
+     "desc": "Stylish, functional workbags for women who do it all, from desk to after-hours.",
+     "founder": "Sindy Wang",
+     "year": "WG24",
+     "byline": "Sindy Wang, WG24",
+     "slug": "sajor",
+     "logo": "logos/sajor.png",
+     "airtable_id": "rec1lg2mty8krGV8K"
+    },
+    {
+     "name": "Swift Running",
+     "url": "https://www.swift-running.com/",
+     "desc": "Performance running shoes, walking footwear and activewear.",
+     "founder": "Pooja Bansal",
+     "year": "WG20",
+     "byline": "Pooja Bansal, WG20",
+     "slug": "swift-running",
+     "logo": "logos/swift-running.png",
+     "airtable_id": "recYUFIRr4eDHzmVb"
     }
    ]
   },
