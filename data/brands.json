@@ -579,6 +579,17 @@
      "slug": "swift-running",
      "logo": "logos/swift-running.png",
      "airtable_id": "recYUFIRr4eDHzmVb"
+    },
+    {
+     "name": "Zena Ziora",
+     "url": "https://www.zenaziora.com/",
+     "desc": "Elegant, sculptural luxury footwear, handcrafted in Italy.",
+     "founder": "Chiso Osuji",
+     "year": "WG25",
+     "byline": "Chiso Osuji, WG25",
+     "slug": "zena-ziora",
+     "logo": "logos/zena-ziora.png",
+     "airtable_id": "recFfTiMIuJFqFfyT"
     }
    ]
   },
